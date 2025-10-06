@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EDD_S16_SofiaP/1.0.0": {
+        "runtime": {
+          "EDD_S16_SofiaP.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EDD_S16_SofiaP/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Leodd\EDD_S16_SofiaP\bin\Debug\net9.0\EDD_S16_SofiaP.exe
+C:\Users\Leodd\EDD_S16_SofiaP\bin\Debug\net9.0\EDD_S16_SofiaP.deps.json
+C:\Users\Leodd\EDD_S16_SofiaP\bin\Debug\net9.0\EDD_S16_SofiaP.runtimeconfig.json
+C:\Users\Leodd\EDD_S16_SofiaP\bin\Debug\net9.0\EDD_S16_SofiaP.dll
+C:\Users\Leodd\EDD_S16_SofiaP\bin\Debug\net9.0\EDD_S16_SofiaP.pdb
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.AssemblyInfoInputs.cache
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.AssemblyInfo.cs
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.csproj.CoreCompileInputs.cache
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.dll
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\refint\EDD_S16_SofiaP.dll
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.pdb
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\EDD_S16_SofiaP.genruntimeconfig.cache
+C:\Users\Leodd\EDD_S16_SofiaP\obj\Debug\net9.0\ref\EDD_S16_SofiaP.dll
